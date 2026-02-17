@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: wisc-v-report
+    runtime: python
+    buildCommand: echo "No build needed"
+    startCommand: python wisc_v_report.py
+    envVars:
+      - key: RENDER
+        value: "true"
+      - key: PYTHON_VERSION
+        value: "3.12.0"
